@@ -1,0 +1,16 @@
+# Build output
+bin/
+obj/
+publish/
+*.zip
+
+# IDE and user files
+.vs/
+*.user
+
+# Local settings and secrets
+local.settings.json
+.env
+
+# Local tooling runtime
+.github/modernize/
